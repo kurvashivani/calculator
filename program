@@ -1,0 +1,9 @@
+def calculator(a, b, operator):
+    if operator == 1:
+        return str(a + b)
+    elif operator == 2:
+        return str(a - b)
+    elif operator == 3:
+        return str(a * b)
+    else:
+        return "Invalid Input"
